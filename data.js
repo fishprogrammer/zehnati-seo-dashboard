@@ -1,11 +1,11 @@
-/* دادهٔ آنالیز SEO ذهن آتی — به‌روز: 2026-11-17 / 2026-11-17 */
+/* دادهٔ آنالیز SEO ذهن آتی — به‌روز: 2026-11-25 / GSC live */
 window.ZEHNATI_SEO = {
   meta: {
     brand: "ذهن آتی",
     domain: "https://zehnati.ir/",
     manager: "دکتر زهرا جعفری",
-    updatedAt: "2026-11-17",
-    updatedAtFa: "2026-11-17",
+    updatedAt: "2026-11-25",
+    updatedAtFa: "2026-11-25",
     phase: 4,
     phaseLabel: "فاز ۴ — ماه ۴: لید CTR + غیربرند + ایندکس",
     week: 5,
@@ -21,14 +21,14 @@ window.ZEHNATI_SEO = {
   },
   seoLeadBrief: {
     lead_bottlenecks_2026_11_02: "✅ گلوگاه لید ۲۰۲۶-۱۱-۰۲: CTR meta ۹/۹ · CTA ۱۱ · غیربرند ۱۶ · ریدایرکت ۸ · IndexNow ✓",
-    verdict: "۱۱/۱۷: Validate Failed=۰ · CTR meta ۹ صفحه P0 تازه شد · حسابداری→قیمت/فرم",
-    updatedAt: "2026-11-17",
-    updatedAtFa: "2026-11-17",
-    source: "GSC Validate زنده + CTR refresh از xlsx 11/17",
-    note: "noindex Pending۴۳۶/Failed۰ · ۴۰۴ Pending۳۰/Failed۰ · meta۹ لندینگ + CTA حسابداری",
+    verdict: "۱۱/۲۵ GSC live: ۱۶٫۸K کلیک · ۱۱۲K نمایش · CTR ۱۵٪ · پوز ۸٫۳ · Indexed ۷۴۳ / Not ۷۴۱",
+    updatedAt: "2026-11-25",
+    updatedAtFa: "2026-11-25",
+    source: "GSC UI live browser 2026-11-25 (3 months Web)",
+    note: "Indexed ۷۴۳ · noindex ۴۳۴ Started · ۴۰۴ ۲۹ Started · CNI ۱۲۰ · Discovered ۱۱۸ · برند قوی در top queries",
     status: [
-      { label: "آدیت 2026-11-17", value: "۷۳/۱۰۰ · ۱۵٬۹۱۴ کلیک · CTR ۱۴٫۵٪", tone: "ok" },
-      { label: "Indexed / Not", value: "۶۲۱ / ۶۶۶", tone: "ok" },
+      { label: "GSC live 2026-11-25", value: "۱۶٫۸K کلیک · CTR ۱۵٪ · پوز ۸٫۳", tone: "ok" },
+      { label: "Indexed / Not", value: "۷۴۳ / ۷۴۱", tone: "ok" },
       { label: "Validate noindex", value: "Pending ۴۳۶ · Failed ۰", tone: "ok" },
       { label: "Validate ۴۰۴", value: "Pending ۳۰ · Failed ۰", tone: "ok" },
       { label: "CTR meta refresh", value: "۹ لندینگ P0 title/desc آپدیت", tone: "ok" },
@@ -101,17 +101,17 @@ window.ZEHNATI_SEO = {
   gscPagesOverview2026_11_17: {
     checkedAt: "2026-11-17",
     lastUpdate: "2026-11-13",
-    indexed: 621,
-    notIndexed: 666,
+    indexed: 743,
+    notIndexed: 741,
     reasons: {
       "redirect": 34,
       "canonical_alternate": 2,
       "403": 1,
       "robots": 1,
       "crawled_not_indexed": 120,
-      "discovered_not_indexed": 41,
-      "noindex": 436,
-      "404": 30,
+      "discovered_not_indexed": 118,
+      "noindex": 434,
+      "404": 29,
       "redirect_error": 1,
       "5xx": 0
     },

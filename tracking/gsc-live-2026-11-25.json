@@ -1,0 +1,83 @@
+{
+  "checked_at": "2026-11-25T12:50:00+03:30",
+  "source": "Google Search Console UI (live browser)",
+  "range": "Last 3 months · Web",
+  "property": "https://zehnati.ir/",
+  "performance": {
+    "clicks": 16800,
+    "clicks_label": "16.8K",
+    "impressions": 112000,
+    "impressions_label": "112K",
+    "ctr": 0.15,
+    "ctr_label": "15%",
+    "position": 8.3
+  },
+  "indexing": {
+    "indexed": 743,
+    "not_indexed": 741,
+    "reasons": {
+      "redirect": 35,
+      "canonical_alternate": 2,
+      "403": 1,
+      "robots": 1,
+      "crawled_not_indexed": 120,
+      "discovered_not_indexed": 118,
+      "noindex": 434,
+      "404": 29,
+      "redirect_error": 1,
+      "5xx": 0
+    }
+  },
+  "top_queries": [
+    {
+      "kw": "ذهن آتی",
+      "clicks": 2224,
+      "impressions": 2894
+    },
+    {
+      "kw": "ذهن اتی",
+      "clicks": 1272,
+      "impressions": 1760
+    },
+    {
+      "kw": "آکادمی ذهن آتی",
+      "clicks": 456,
+      "impressions": 685
+    },
+    {
+      "kw": "ذهن آتی اصفهان",
+      "clicks": 347,
+      "impressions": 534
+    },
+    {
+      "kw": "موسسه ذهن آتی",
+      "clicks": 337,
+      "impressions": 503
+    },
+    {
+      "kw": "هزینه مشاوره ذهن آتی نی نی سایت",
+      "clicks": 332,
+      "impressions": 1041
+    },
+    {
+      "kw": "زهرا جعفری",
+      "clicks": 244,
+      "impressions": 2422
+    },
+    {
+      "kw": "zehnati",
+      "clicks": 228,
+      "impressions": 315
+    },
+    {
+      "kw": "مشاور تحصیلی رایگان اصفهان",
+      "clicks": 217,
+      "impressions": 478
+    },
+    {
+      "kw": "سایت ذهن آتی",
+      "clicks": 202,
+      "impressions": 236
+    }
+  ]
+}
