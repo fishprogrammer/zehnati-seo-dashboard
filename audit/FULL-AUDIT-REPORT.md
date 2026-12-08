@@ -1,6 +1,6 @@
 # Full SEO Audit — `/seo audit` — zehnati.ir
 
-**Generated:** 2026-11-17T13:42:15+03:30  
+**Generated:** 2026-12-08T18:15:26+03:30  
 **Health Score:** 73/100  
 **GSC 3m:** 15,914 کلیک · 109,496 نمایش · CTR 14.53% · pos 8.53  
 **WoW:** 1033 کلیک (-2.2٪)
@@ -48,7 +48,7 @@
 
 | URL | Status | H1 | Note |
 |-----|-------:|---:|------|
-| `/` | 200 | 1 | Local/Edu |
+| `/` | 200 | 0 | Local/Edu |
 | `/about/` | 200 | 1 | Local/Edu |
 | `/contact-us/` | 200 | 1 | Local/Edu |
 | `/auth/` | 200 | 0 | noindex · Local/Edu |

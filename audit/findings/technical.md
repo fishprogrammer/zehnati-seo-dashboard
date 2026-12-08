@@ -19,7 +19,7 @@
 
 | URL | Status | H1 | noindex | Schema snippets |
 |-----|-------:|---:|:-------:|-----------------|
-| `/` | 200 | 1 |  | ContactPoint, ImageObject, LocalBusiness, Person |
+| `/` | 200 | 0 |  | ContactPoint, ImageObject, LocalBusiness, Person |
 | `/about/` | 200 | 1 |  | BreadcrumbList, ContactPoint, ImageObject, ListItem |
 | `/contact-us/` | 200 | 1 |  | Article, BreadcrumbList, ContactPoint, ImageObject |
 | `/auth/` | 200 | 0 | yes | Article, BreadcrumbList, ContactPoint, ImageObject |

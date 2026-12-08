@@ -1,11 +1,11 @@
-/* دادهٔ آنالیز SEO ذهن آتی — به‌روز: 2026-11-25 / GSC live */
+/* دادهٔ آنالیز SEO ذهن آتی — به‌روز: 2026-11-17 / 2026-11-17 */
 window.ZEHNATI_SEO = {
   meta: {
     brand: "ذهن آتی",
     domain: "https://zehnati.ir/",
     manager: "دکتر زهرا جعفری",
-    updatedAt: "2026-11-25",
-    updatedAtFa: "2026-11-25",
+    updatedAt: "2026-12-08",
+    updatedAtFa: "2026-11-17",
     phase: 4,
     phaseLabel: "فاز ۴ — ماه ۴: لید CTR + غیربرند + ایندکس",
     week: 5,
@@ -27,7 +27,7 @@ window.ZEHNATI_SEO = {
     source: "GSC UI live browser 2026-11-25 (3 months Web)",
     note: "Indexed ۷۴۳ · noindex ۴۳۴ Started · ۴۰۴ ۲۹ Started · CNI ۱۲۰ · Discovered ۱۱۸ · برند قوی در top queries",
     status: [
-      { label: "GSC live 2026-11-25", value: "۱۶٫۸K کلیک · CTR ۱۵٪ · پوز ۸٫۳", tone: "ok" },
+      { label: "آدیت 2026-11-17: 73/۱۰۰ — GSC 3m 15٬914 کلیک · WoW -2.2٪ · P0~1694", value: "۱۶٫۸K کلیک · CTR ۱۵٪ · پوز ۸٫۳", tone: "ok" },
       { label: "Indexed / Not", value: "۷۴۳ / ۷۴۱", tone: "ok" },
       { label: "Validate noindex", value: "Pending ۴۳۶ · Failed ۰", tone: "ok" },
       { label: "Validate ۴۰۴", value: "Pending ۳۰ · Failed ۰", tone: "ok" },
